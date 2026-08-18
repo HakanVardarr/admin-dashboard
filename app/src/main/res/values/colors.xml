@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryNavy">#123A5C</color>
+    <color name="accentSuccess">#1E7E34</color>
+    <color name="accentWarning">#B85C00</color>
+    <color name="accentOnDuty">#DC6803</color>
+</resources>
